@@ -40,10 +40,10 @@
     }
   },
   "dependencies": {
-    "@matter/general": "^0.18.1",
-    "@matter/nodejs": "^0.18.1",
-    "@matter/types": "^0.18.1",
-    "@project-chip/matter.js": "^0.18.1",
+    "@matter/general": "^0.18.2",
+    "@matter/nodejs": "^0.18.2",
+    "@matter/types": "^0.18.2",
+    "@project-chip/matter.js": "^0.18.2",
     "typescript": "^5.4.0"
   },
   "devDependencies": {
